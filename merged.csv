@@ -1,0 +1,11 @@
+id,name,species,weight_kg,Vaccination,Last_Checkup
+1,bella,dog,12,Yes,2024-01
+2,leo,cat,4,No,2024-03
+3,nala,dog,18,Yes,2024-02
+4,max,dog,12,Yes,2023-12
+5,luna,cat,3,No,2024-01
+6,rocky,cat,2,Yes,2024-03
+7,simba,dog,15,No,2023-11
+8,mia,cat,5,Yes,2024-02
+9,bruno,dog,22,Yes,2024-01
+10,zara,dog,8,No,2024-03

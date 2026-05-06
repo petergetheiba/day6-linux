@@ -1,0 +1,17 @@
+=== VETERINARY DATA TRANSFORMATION REPORT ===
+
+Total animals:
+10
+
+Average weight:
+10.1 kg
+
+Heavy animals over 10kg:
+bella dog 12kg
+nala dog 18kg
+max dog 12kg
+simba dog 15kg
+bruno dog 22kg
+
+Merged records:
+11 merged.csv
